@@ -1,0 +1,11 @@
+Dónde realizo los cambios
+Cambios realizados en AddEditFragment métodos saveContact y onLoadFinished.
+
+Por qué eligio ese lugar: 
+Porque es el lugar donde reside la lógica de entrada de datos y donde se tiene acceso a los valores originales y nuevos simultáneamente.
+
+Que problemas encontró:
+El problema mayor fue normalizar el teléfono antes de la validación para no rechazar formatos válidos con guiones.
+
+Como lo resolvió
+Utilice lo siguiente  replaceAll("[\\s-]", "") para limpiar el string antes de verificar la longitud de 10 dígitos.

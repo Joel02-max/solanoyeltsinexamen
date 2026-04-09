@@ -1,0 +1,17 @@
+1.Describa paso a paso qué ocurre en su aplicación cuando el usuario guarda un contacto.
+
+Se capturan los datos de los TextInputLayout, se validan los campos, y se empaquetan en un ContentValues esto envia al ContentResolver para insertar o actualizar los datos del DatabaseDescription.
+
+2. Indique cómo se almacenan los datos del contacto en su aplicación.
+
+Se utiliza SQLite como motor de base de datos local, gestionado a través de un ContentProvider personalizado.
+
+
+3. Explique cómo se realiza la navegación entre pantallas o fragments en su aplicación.
+
+Se realiza mediante el FragmentManager reemplazando fragmentos en el contenedor principal del (MainActivity). Los datos entre pantallas se pasan mediante un Bundle que contiene el Uri del contacto.
+
+
+4. Mencione un problema que podría ocurrir si una operación costosa se ejecuta en la interfaz (UI) y explique por qué.
+
+Podría ocurrir un  (Application Not Responding). La interfaz se quedaría congelada porque el hilo principal (Main Thread) estaría bloqueado procesando datos en lugar de atender los eventos del usuario como los toques.
